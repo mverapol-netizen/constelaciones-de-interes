@@ -1,0 +1,12 @@
+[project]
+name = "constelaciones"
+version = "0.1.0"
+description = "Pipeline para inspección automática de esquema y extracción del Congreso desde los catálogos InfoLobby (Chile)."
+readme = "README.md"
+requires-python = ">=3.8"
+
+[project.optional-dependencies]
+
+[build-system]
+requires = ["setuptools>=42","wheel"]
+build-backend = "setuptools.build_meta"
